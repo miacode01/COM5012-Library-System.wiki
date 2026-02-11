@@ -18,7 +18,7 @@
 * The system will allow members to view and manage fines.
 * The system can support online fine payments.
 
-6. The system shall send notifications for: due date reminders, overdue books, reservation availability.
+6. The system will send notifications for: due date reminders, overdue books, reservation availability.
 
 ***
 
