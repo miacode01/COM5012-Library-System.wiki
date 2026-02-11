@@ -4,7 +4,7 @@
 * The system allows admins to manage user accounts.
 
 2. The system allows librarians to add, edit, and delete books/resources.
-* The system will store book details such as: title and availability Status.
+* The system will store book details such as: title and availability status.
 
 3. The system allows members to search for books by title.
 * Users can browse books by category or availability. 
@@ -18,7 +18,7 @@
 * The system will allow members to view and manage fines.
 * The system can support online fine payments.
 
-6. The system shall send notifications for: Due date reminders, overdue books, reservation availability.
+6. The system shall send notifications for: due date reminders, overdue books, reservation availability.
 
 ***
 
