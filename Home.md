@@ -13,6 +13,7 @@ A small, simple and efficient **Library System** designed for members, librarian
 
 [List Of Requirements](https://github.com/miacode01/COM5012-Library-System/wiki/List-Of-Requirements)
 
+[Pseudo Code](https://github.com/miacode01/COM5012-Library-System/wiki/Pseudo-Code)
 
 ## Key Features
 ### Member
