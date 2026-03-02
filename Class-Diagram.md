@@ -1,1 +1,1 @@
-![Class Diagram](https://github.com/user-attachments/assets/fa9b6ebf-4cb4-4e63-8698-0fb24aa79e83)
+![Class Diagram Updated](https://github.com/user-attachments/assets/da3fce54-4a4c-431a-8112-5ca407064f78)
