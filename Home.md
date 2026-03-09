@@ -15,6 +15,8 @@ A small, simple and efficient **Smart Management Library System** designed for m
 
 [Pseudo Code](https://github.com/miacode01/COM5012-Library-System/wiki/Pseudo-Code)
 
+[Test Strategy](https://github.com/miacode01/COM5012-Library-System/wiki/Test-Strategy)
+
 ## Key Features
 ### Member
 * Log in to account and manage book inventory.
