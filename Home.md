@@ -3,7 +3,7 @@
 
 ## Welcome to the COM5012-Library-System wiki!
 
-A small, simple and efficient **Library System** designed for members, librarians and admins to manage activities such as manage books, borrowing and much more within an object oriented program.
+A small, simple and efficient **Smart Management Library System** designed for members, librarians and admins to manage activities such as manage books, borrowing and much more within an object oriented program.
 
 **Note: To view the following elements, click on the links provided within the table of contents.**
 
@@ -22,16 +22,21 @@ A small, simple and efficient **Library System** designed for members, librarian
 * Return books at any time.
 * View books that they borrowed.
 * See payments of overdue books.
+* Reserve books.
+* More than one member can borrow books.
 
 ### Librarian
 * Create overdue days for the member (the number of days increases the book fines).
+* Add more books to the system.
+* Handle reservation requests from members.
 
 ### Admin/Administrator
 * Calculate fines based on the overdue days of the amount of books borrowed.
 * Can clear fines at any time.
+* Add new members to the system.
 
 ### User Menus
-* The member, librarian and admin all have their own menus, managing tasks are done in a simple and easy to navigate way.
+* The member(s), librarian and admin all have their own menus, managing tasks are done in a simple and easy to navigate way.
 
 
 
