@@ -1,1 +1,3 @@
-![Class Diagram Updated](https://github.com/user-attachments/assets/da3fce54-4a4c-431a-8112-5ca407064f78)
+
+<img width="1087" height="641" alt="Class Diagram" src="https://github.com/user-attachments/assets/452cd8e3-d073-492c-9d86-24699a1a466d" />
+
