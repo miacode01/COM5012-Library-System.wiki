@@ -28,6 +28,9 @@
 > 6. The system will automatically calculate overdue fines.
 * The system will allow members to view and manage fines.
 
+>7. The system will automatically send alerts to the system.
+* When a book is already reserved.
+* The amount of overdue fines. 
 ***
 
 ## NON FUNCTIONAL REQUIREMENTS 
