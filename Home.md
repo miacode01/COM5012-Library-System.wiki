@@ -21,6 +21,7 @@ A small, simple and efficient **Smart Management Library System** designed for m
 ### Member
 * Log in to account and manage book inventory.
 * Borrow a maximum of five books.
+* Search books by keyword.
 * Return books at any time.
 * View books that they borrowed.
 * See payments of overdue books.
