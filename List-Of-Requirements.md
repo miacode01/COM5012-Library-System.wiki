@@ -28,9 +28,6 @@
 > 6. The system will automatically calculate overdue fines.
 * The system will allow members to view and manage fines.
 
-
-> 7. The system will send notifications for: due date reminders, overdue books, reservation availability.
-
 ***
 
 ## NON FUNCTIONAL REQUIREMENTS 
